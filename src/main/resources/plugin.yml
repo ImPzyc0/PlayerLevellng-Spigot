@@ -1,0 +1,14 @@
+name: PlayerLevelling
+version: '${project.version}'
+main: com.playerleveling.playerleveling.PlayerLeveling
+api-version: 1.19
+authors: [ Pzyc0, DanielBaur ]
+description: Player Levelling system Plugin
+commands:
+  leveladmin:
+    description: penis
+
+  level:
+    description: test
+depend:
+  - PlaceholderAPI
